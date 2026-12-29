@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blinking Fish: Eye Lick It</title>
+<meta name="description" content="Eye Lick It is a pixel art roguelite about a hungry mouth. Play the free demo in your browser.">
+<meta property="og:title" content="Eye Lick It"><meta property="og:description" content="You are hungry. The walls have eyes, and the eyes want your teeth.">
+<meta property="og:image" content="https://blinkingfish.games/img/eye-lick-it.png"><meta property="og:url" content="https://blinkingfish.games/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:VT323;src:url(img/VT323-Regular.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#120a16;color:#f3dcc4;font:24px/1.35 VT323,ui-monospace,monospace;font-variant-ligatures:none}
+img{display:block;max-width:100%;height:auto;image-rendering:pixelated}
+a{color:#ffb14a}a:focus-visible{outline:4px solid #fcce54;outline-offset:4px}
+.art{width:100%;height:80vh;max-height:56.25vw;object-fit:cover;object-position:50% 14%}
+/* the gum of the game: the line where the art ends and the page begins */
+.gum{background:#3a0d12;border-top:6px solid #e2512f;box-shadow:inset 0 6px 0 #8c2320;padding:44px 20px 52px;text-align:center}
+h1{font-weight:400;font-size:clamp(30px,4.6vw,46px);line-height:1.15;margin:0 auto 26px;max-width:24em;text-wrap:balance}
+.play{display:inline-block;background:#fcce54;color:#2a0a0c;text-decoration:none;font-size:32px;line-height:1;padding:16px 30px 18px;box-shadow:0 6px 0 #a5661a}
+.play:hover{background:#ffe08a}.play:active{transform:translateY(6px);box-shadow:none}
+.show{max-width:1240px;margin:auto;padding:56px 20px;display:grid;gap:34px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+figure{margin:0}figure img{width:100%}figcaption{padding-top:10px}
+footer{display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:center;padding:36px 20px 56px;background:#0c0710}
+footer img{width:90px}footer p{margin:0}
+@media(max-width:600px){.art{max-height:none;height:62vw;min-height:250px}}
+</style></head><body>
+<main>
+<img class="art" src="img/eye-lick-it.png" width="1920" height="1080" alt="Eye Lick It: a long tongue coming out of a row of teeth wraps around a giant yellow eye">
+<div class="gum">
+<h1>You are hungry. The walls have eyes, and the eyes want your teeth. So... go eat!</h1>
+<a class="play" href="https://blinkingfish.itch.io/eyelickit">Play the free demo</a>
+</div>
+<div class="show">
+<figure><img src="img/lick.gif" width="616" height="348" loading="lazy" alt="Tongues lick eyes out of a round tunnel"><figcaption>Lick them before they climb to the rim.</figcaption></figure>
+<figure><img src="img/fuse.gif" width="616" height="348" loading="lazy" alt="Two mutations fuse and the mouth grows several tongues"><figcaption>Fuse mutations and find out what grows on you.</figcaption></figure>
+<figure><img src="img/bosses.gif" width="616" height="348" loading="lazy" alt="The Spider, the Lung and the Heart appear one after the other"><figcaption>Meet more than 20 bosses on the way down.</figcaption></figure>
+</div>
+</main>
+<footer><img src="img/blinking-fish.png" width="270" height="270" alt="Blinking Fish"><p>Made by Blinking Fish in Porto Alegre, Brazil.<br><a href="mailto:contact@blinkingfish.games">contact@blinkingfish.games</a><br><a href="privacy/">Privacy policy</a></p></footer>
+</body></html>
